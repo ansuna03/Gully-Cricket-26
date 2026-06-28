@@ -1,0 +1,6 @@
+{
+  "name": "Scorer",
+  "description": "Professional cricket scoring application supporting single player games, head-to-head matches, and player/team statistics with Local Storage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
